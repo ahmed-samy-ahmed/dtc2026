@@ -1,0 +1,14 @@
+.btnUp{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: green;
+    width: 70px;
+    height: 40px;
+    border-radius: 10%;
+    /* display: none; */
+}
+
+.hideBtn{
+    display: none;
+}

@@ -1,0 +1,68 @@
+.parent{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr ;
+    grid-template-rows: 100px 1fr 150px;
+    grid-template-areas: "nav nav nav" 
+                         "lside content rside" 
+                         "foot foot foot" ;
+}
+.parent div{
+    background-color: violet;
+    border: 3px solid;
+}
+.child1{
+    grid-area: nav;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.child1 img{
+    width: 100px;
+    height: 100px;
+}
+.child1 ul li{
+    display: inline;
+    background-color: teal;
+    font-size: 25px;
+    margin-right: 25px;
+    padding: 10px;
+    border-radius: 15px;
+}
+.child1 ul li:hover{
+    background-color: slateblue;
+}
+.child2{
+    grid-area: lside;
+}
+.child2 ul{
+    list-style-type: none;
+    list-style-position: outside;
+}
+.child2 ul li{
+    width: 100%;
+    padding: 20px;
+    font-size: 30px;
+    margin-left: -30px;
+}
+.child2 ul li:hover{
+    background-color: rgba(0, 0, 0, 0.371);
+}
+.child2 ul li a{
+    text-decoration: none;
+}
+.child3{
+    grid-area: content;
+}
+.child4{
+    grid-area: rside;
+}
+.child5{
+    grid-area: foot;
+    display: flex;
+    justify-content: center;
+}
+.child5 div{
+    width: 30%;
+    border: none;
+}

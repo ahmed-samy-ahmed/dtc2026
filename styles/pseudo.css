@@ -1,0 +1,49 @@
+
+p::first-line{
+    color: blue;
+}
+
+p::first-letter{
+    color: red;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+p::selection{
+    background-color: rgb(0, 50, 0);
+    color: yellow;
+}
+
+h1{
+    position: relative;
+    width: 150px;
+}
+h1::after{
+    content: "";
+    width: 4px;
+    height: 100%;
+    background-color: red;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+input:focus{
+    background-color: tomato;
+    color: blue;
+    /* font-size: 20px; */
+}
+input:read-only{
+    background-color: gray;
+}
+input:required{
+    background-color: violet;
+}
+input:invalid{
+    background-color: red;
+}
+a:link{
+    color: red;
+}
+a:visited{
+    color: green;
+}

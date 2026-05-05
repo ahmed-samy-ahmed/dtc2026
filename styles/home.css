@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Betania+Patmos+In+GDL&display=swap');
+
+
+
+label{
+    color: rgb(255, 170, 0);
+    background-color: rgb(76, 34, 4);
+}
+
+body{
+    margin: 0;
+    padding: 0px;
+
+    background-color: wheat;
+
+
+    /* background-image: url(../images/background.jpg); */
+    background-size: 100%  200px;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    /* background-position: left bottom; */
+
+}
+
+.tbl{
+    background-color: slategray;
+}
+
+input{
+    background-color: cornflowerblue;
+    color: blue;
+}
+
+textarea{
+    background-color: violet;
+}
+
+
+.first{
+    /* background-color: rgb(208, 69, 159); */
+
+    /* 0-9   10=a  11=b  12=c   13=d   14=e   15=f */
+    background-color: #49a274;
+    width: 500px;
+    height: 400px;
+
+    background-image: url(../images/content2.jpg);
+    background-size: 100% 100%;
+}
+
+#pic{
+    width: 100%;
+    height: 50px;
+}
+
+/* h1{
+    color: red;
+    background-color: rgb(142, 133, 121);
+    font-size: 100px;
+    font-style: italic;
+    font-weight: 900;
+    text-align: center;
+    text-decoration: wavy underline blue;
+} */
+
+/* li{
+    text-align: justify;
+} */
+
+
+.firstTbl{
+
+    /* تدرج خطى */
+    background: linear-gradient( 45deg, blue , gray , white , red);
+
+    /* تدرج دائرى */
+    /* background: radial-gradient( at bottom left , green ,white , blue); */
+
+}
+
+
+
+#link{
+    margin: 40px;
+}
+
+/* img{
+    width: 300px;
+    height: 150px; */
+
+    /* المسافة بينها وبين العناصر المحيطة بها متساوية 10 بكسل */
+    /* margin: 10px; */
+
+    /* margin-right: 10px;
+    margin-left: 30px;
+    margin-bottom: 15px;
+    margin-top: 20px; */
+
+
+    /*      top - right - bottom - left */
+    /* margin: 20px 10px 15px 30px ; */
+
+/*      top/bottom    right/left */
+    /* margin: 20px     15px;
+
+    border-radius: 50%;
+
+} */
+
+
+p{
+    background-color: rgba(137, 43, 226 );
+
+    /* display: none;     */
+    /* visibility: hidden; */
+    /* opacity: .5; */
+    
+    font-family: "Betania Patmos", cursive;
+    
+
+    font-size: larger;
+    text-align: justify;
+
+    /* padding: 15px; */
+    padding-left: 20px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 25px;
+
+    padding: 10px 30px 25px 20px ;
+
+    padding: 20px 10px;
+
+
+    margin: 20px;
+
+    box-shadow: 7px 5px 15px red;
+
+    border-radius: 30px;
+}
+
+button{
+    background-color: skyblue;
+    color: rgb(4, 4, 172);
+    font-size: 20px;
+    font-weight: 800;
+    width: 100px;
+    height: 50px;
+
+    margin-right: 20px;
+
+    border: 5px solid red;
+
+    /* border-width: 5px;
+    border-style: double;
+    border-color: springgreen; */
+
+    border-bottom: 5px double blue;
+    border-top: 8px dashed green;
+
+    border-radius: 10px;
+
+}
+
+.w{
+    text-shadow: -7px 5px 6px rgba(0, 0, 0, 0.833);
+    background-color: #49a274;
+
+    font-family: "Betania Patmos In GDL", cursive;
+    color: red;   
+    font-weight: 900;
+
+
+    display: inline-block;    /*inline    /     block    /     inline-block */
+
+    width: 50%;
+    height: 100px;
+
+    box-shadow: 5px 4px 10px gray;
+    /* border-radius: 10px; */
+}
+
+
+
+/* .main{
+    width: 500px;
+    height: 200px;
+    background-color: tomato;
+    
+} */
+
+.btn{
+
+    width: 100px;
+    height: 50px;
+
+
+    /* بيتحرك حسب المنطقة الموجود بها */
+    /* position: relative; */
+    /* top: 50px;
+    left: 100px; */
+    /* bottom: 40px;
+    right: 15px; */
+
+    /* static العنصر بيتحرك حسب الاب ولازم الاب ياخد بوزيسشن غير ال  */
+    /* position: absolute;
+    top: 20px;
+    left: 50px; */
+
+    /* العنصر بيكون ثابت فى مكان معين فى الصفحة */
+    /* position: fixed;
+    bottom: 20px;
+    right: 15px; */
+
+    /* العنصر بيتثبت على مسافة معينة اذا تحققت */
+    position: sticky;
+    top: 20px;
+}
+
+
+.main{
+    width: 500px;
+    height: 300px;
+    background-color: aquamarine;
+    position: relative;
+}
+
+.main .f1{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+
+    position: absolute;
+
+    z-index: 6;
+}
+
+.main .f2{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+
+    position: absolute;
+
+    left: 20px;
+    top: 20px;
+    z-index: 20;
+}
+
+.main .f3{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    z-index: 30;
+/*     
+    transition-duration: 2s;     مدة الحركة
+    transition-delay: 3s;        تأخير على بداية تشغيل الحركة 
+    transition-property: background-color , left ;     transition تحديد الخصائص اللى هيتطبق عليها ال 
+    transition-timing-function:linear ;    تحديد سرعة الحركة 
+
+    */
+
+    transition: 2s linear  ;
+
+}
+
+.main .f3:hover{
+    /* width: 150px;
+    height: 150px; */
+    /* transform: rotate(40deg); */
+    /* transform: scale(1.5); */
+    /* transform: skew(30deg); */
+    transform: translate(-40px , -30px);
+
+
+
+
+    background-color: rgb(0, 53, 0);
+    /* left: 80px; */
+    color: aliceblue;
+}
+
+
+
+
+.main .f4{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+
+    position: absolute;
+
+    left: 60px;
+    top: 60px;
+
+    z-index: 25;
+}
+
+/* start Navbar  */
+nav{
+    width: 100%;
+    height: 90px;
+    background-color: cadetblue;
+    margin-bottom: 100px;
+    box-shadow: 0px 10px 15px gray;
+    position: fixed;
+    z-index: 100;
+}
+nav img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    transition: .2s;
+}
+nav img:hover{
+    transform: scale(1.1);
+}
+nav ul{
+    position: relative;
+    left: 800px;
+    bottom: 84px;
+}
+
+
+nav ul li{
+    display: inline-block;
+    font-size: 20px;
+    margin-left: 20px;
+    background-color: black;
+    padding: 10px;
+    width: 100px;
+    text-align: center;
+    transition: .3s;
+    border-radius: 10px;
+    color: antiquewhite;
+}
+
+/* nav ul li:hover{
+    background-color: tomato;
+    color: black;
+    transform: scale(1.2);
+    cursor: pointer;
+} */
+
+
+
+
+ul .list .products{
+    background-color: red;
+    position: relative;
+    z-index: 200;
+}
+
+
+
+
+
+
+
+
+
+/*  End Navbar  */
